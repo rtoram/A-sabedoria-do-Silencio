@@ -1,0 +1,7 @@
+{
+  "name": "A Sabedoria do Silêncio",
+  "description": "Uma experiência zen e minimalista baseada no Tao Te Ching de Lao-Tsé, oferecendo sabedoria diária, oráculo, podcasts e histórias de superação.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
